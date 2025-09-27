@@ -1,0 +1,22 @@
+Inputs:
+a = 12345678h (305419896)
+b = 87654321h (2271560481)
+
+Results:
+ADD  = 99999999h   (2576980377)
+SUB  = 8ACF1357h   (-1966140585, 2’s comp)
+AND  = 02244220h   (36064800)
+OR   = 97755779h   (2535934489)
+XOR  = 95511559h   (2499869699)
+NOR  = 688AA886h   (1759032806)
+NOT  = EDCBA987h   (3989547399)
+SLA  = 2468ACF0h   (610839792)   // since b[0] = 1 → shift by 1
+SRL  = 091A2B3Ch   (152709948)   // since b[0] = 1 → shift by 1
+SRA  = 091A2B3Ch   (152709948)   // since MSB of a=0, same as SRL
+INC  = 12345679h   (305419897)
+DEC  = 12345677h   (305419895)
+SLT  = 00000001h   (1, since a < b)
+SGT  = 00000000h   (0, since a < b is false)
+LUI  = 56780000h   (1450747904)
+HAM  = 0000000Dh   (13 ones in a)
+

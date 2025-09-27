@@ -1,0 +1,108 @@
+module AND(
+    input [31:0] R2,
+    input [31:0] R3,
+    output [31:0] R1
+);
+
+module DEC(
+    input [31:0] R2,
+    output [31:0] R1
+);
+
+module full_adder(
+    input a, b, cin,
+    output sum, cout
+);
+
+module half_adder(
+    input wire a, b,
+    output wire sum, cout
+);
+
+module HAM(
+    input [31:0] R2,
+    output [31:0] R1
+);
+
+module INC(
+    input [31:0] R2,
+    output [31:0] R1
+);
+
+module LUI(
+    input [31:0] R2,
+    output [31:0] R1
+);
+
+module NOR(
+    input [31:0] R2,
+    input [31:0] R3,
+    output [31:0] R1
+);
+
+module NOT(
+    input [31:0] R2,
+    output [31:0] R1
+);
+
+module OR(
+    input [31:0] R2,
+    input [31:0] R3,
+    output [31:0] R1
+);
+
+module rca16 (a, b, cin, sum, cout);
+module rca32 (
+    input [31:0] a, b,
+    input cin,
+    output [31:0] sum,
+    output cout
+);
+module rca4(
+    input [3:0]  a, b,
+    input cin,
+    output [3:0] sum,
+    output cout
+);
+
+module SGT(
+    input [31:0] R2,
+    input [31:0] R3,
+    output [31:0] R1
+);
+
+module SLA(
+    input [31:0] R2,
+    input [32:0] R3,
+    output [31:0] R1
+);
+
+module SLT(
+    input [31:0] R2,
+    input [31:0] R3,
+    output [31:0] R1
+);
+
+module SRA(
+    input [31:0] R2,
+    input [32:0] R3,
+    output [31:0] R1
+);
+
+module SRL(
+    input [31:0] R2,
+    input [32:0] R3,
+    output [31:0] R1
+);
+
+module SUB(
+    input [31:0] R2,
+    input [31:0] R3,
+    output [31:0] R1
+);
+
+module XOR(
+    input [31:0] R2,
+    input [31:0] R3,
+    output [31:0] R1
+);
