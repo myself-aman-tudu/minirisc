@@ -1,0 +1,22 @@
+Array Elements:
+
+0x0000000F
+0x00000055
+0x000000AA
+0x12345678
+0xFFFFFFFF
+
+Individual Hamming Weights:
+
+0x0000000F : 4
+0x00000055 : 4
+0x000000AA : 4
+0x12345678 : 13
+0xFFFFFFFF : 32
+
+Expected Result : 57
+
+Hexadecimal : 00000039
+Decimal     : 57
+
+Destination Register : R3

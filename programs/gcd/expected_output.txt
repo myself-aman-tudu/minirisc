@@ -1,0 +1,17 @@
+A : 48
+B : 18
+
+Euclid Iterations:
+
+(48, 18)
+(30, 18)
+(12, 18)
+(12, 6)
+(6, 6)
+
+Expected Result : 6
+
+Hexadecimal : 00000006
+Decimal     : 6
+
+Destination Register : R3

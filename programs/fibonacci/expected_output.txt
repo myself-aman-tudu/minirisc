@@ -1,0 +1,21 @@
+N : 10
+
+Fibonacci Sequence:
+0
+1
+1
+2
+3
+5
+8
+13
+21
+34
+55
+
+Expected Result : 55
+
+Hexadecimal : 00000037
+Decimal     : 55
+
+Destination Register : R3

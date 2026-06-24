@@ -1,0 +1,28 @@
+Matrix A
+
+1 2
+3 4
+
+Matrix B
+
+5 6
+7 8
+
+Expected Result C = A x B
+
+19 22
+43 50
+
+Hexadecimal
+
+00000013
+00000016
+0000002B
+00000032
+
+Stored At
+
+Address 32 : C[0][0] = 19
+Address 36 : C[0][1] = 22
+Address 40 : C[1][0] = 43
+Address 44 : C[1][1] = 50

@@ -1,0 +1,9 @@
+Multiplicand : 13
+Multiplier   : -7
+
+Expected Product : -91
+
+Hexadecimal : FFFFFFA5
+Decimal     : -91
+
+Destination Register : R2

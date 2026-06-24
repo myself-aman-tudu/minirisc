@@ -1,0 +1,3 @@
+LD R1, 0(R0)
+HAM R2, R1
+HALT
